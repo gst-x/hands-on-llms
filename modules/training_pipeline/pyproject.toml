@@ -23,7 +23,7 @@ psutil = "^5.9.5"
 torch = "2.0.1"
 fire = "^0.5.0"
 comet-llm = "^1.1.0"
-unstructured = "^0.10.28"
+unstructured = ">=0.10.28,<0.19.0"
 
 
 [tool.poetry.group.dev]
